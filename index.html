@@ -4,1041 +4,331 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Wander Farias — Desenvolvedor Python & Web</title>
   <link rel="icon" type="image/png" href="favicon-48.png">
-
-  <meta
-    name="description"
-    content="Portfólio de Wander Farias, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Python e Web."
-  >
-
-  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="Portfólio de Wander Farias, estudante de ADS e desenvolvedor Python e Back-end.">
+  <meta name="theme-color" content="#111111">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- FUNDO -->
-  <div class="background-glow glow-1"></div>
-  <div class="background-glow glow-2"></div>
-  <div class="noise"></div>
-
-  <!-- =========================
-        NAVEGAÇÃO
-  ========================== -->
   <header class="nav">
-
-    <a href="#sobre" class="nav__brand">
-      WF<span class="nav__brand-dot">.</span>
-    </a>
-
-    <nav class="nav__links" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#formacao">Formação</a>
-      <a href="#certificados">Certificados</a>
-      <a href="#contato" class="nav__cta">Contato</a>
-    </nav>
-
+    <div class="nav__inner">
+      <a href="#topo" class="nav__brand">Wander Farias</a>
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#certificados">Certificados</a>
+        <a href="#contato" class="nav__cta">Contato</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="container">
+  <main class="container" id="topo">
 
-    <!-- =========================
-         HERO
-    ========================== -->
-    <section
-      class="terminal reveal"
-      id="sobre"
-      aria-label="Apresentação"
-    >
-
-      <div class="terminal__bar">
-
-        <span class="dot dot--red"></span>
-        <span class="dot dot--yellow"></span>
-        <span class="dot dot--green"></span>
-
-        <span class="terminal__path">
-          wander@dev:~
-        </span>
-
-        <span class="terminal__status">
-          ● online
-        </span>
-
-      </div>
-
-      <div class="terminal__body">
-
-        <!-- VÍDEO DE FUNDO DO HERO -->
-      <video
-        class="hero-video-bg"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        aria-hidden="true"
-      >
-        <source
-          src="Video de fundo do site.mp4"
-          type="video/mp4"
-        >
-      </video>
-
-      <!-- CAMADA DE PROTEÇÃO PARA O TEXTO -->
-      <div class="hero-video-overlay"></div>
-
-        <!-- FOTO -->
-        <div class="avatar-wrapper">
-
-          <div class="avatar-glow"></div>
-
-          <img
-            src="Foto.jpg"
-            alt="Foto de Wander Farias"
-            class="avatar-img"
-            onerror="this.style.display='none'; document.querySelector('.avatar-fallback').style.display='flex';"
-          >
-
-          <div
-            class="avatar-fallback"
-            aria-hidden="true"
-          >
-            WF
-          </div>
-
-        </div>
-
-        <!-- APRESENTAÇÃO -->
-        <p class="terminal__line">
-          <span class="prompt">$</span> whoami
-        </p>
-
-        <h1 class="terminal__out">
-          Wander Farias
+    <!-- HERO -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero__content">
+        <p class="hero__kicker">Desenvolvedor Python & Back-end · Brasil</p>
+        <h1 class="hero__title">
+          Construo APIs, sistemas web e automações em Python.
         </h1>
-
-        <p class="terminal__line">
-          <span class="prompt">$</span> cat sobre.txt
+        <p class="hero__subtitle">
+          Estudante de Análise e Desenvolvimento de Sistemas (4º semestre na Estácio).
+          Foco em Flask, FastAPI, SQL e PostgreSQL — atualmente desenvolvendo o <strong>StudyRoom</strong>.
         </p>
 
-        <p class="terminal__out terminal__out--muted">
-
-          <strong>
-            Desenvolvedor Python & Web
-          </strong>
-
-          <br>
-
-          Estudante de Análise e Desenvolvimento de Sistemas
-
-          <br>
-
-          <span
-            class="typed"
-            id="typed"
-          ></span>
-
-          <span class="cursor">▌</span>
-
-        </p>
-
-        <!-- BADGES -->
-        <div class="badges">
-
-          <span class="badge">
-            Desenvolvedor em evolução
-          </span>
-
-          <span class="badge badge--outline">
-            Brasil 🇧🇷
-          </span>
-
-          <span class="badge badge--green">
-            Disponível para oportunidades
-          </span>
-
+        <div class="hero__actions">
+          <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+          <a href="https://github.com/wander671" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/wander-farias-396066363/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">LinkedIn ↗</a>
         </div>
-
-        <!-- BOTÕES -->
-        <div class="hero-actions">
-
-          <a
-            href="#projetos"
-            class="hero-button hero-button--primary"
-          >
-            Ver projetos <span>↓</span>
-          </a>
-
-          <a
-            href="https://github.com/wander671"
-            target="_blank"
-            rel="noopener"
-            class="hero-button hero-button--secondary"
-          >
-            GitHub <span>↗</span>
-          </a>
-
-        </div>
-
       </div>
 
-    </section>
-
-
-    <!-- =========================
-         REDES SOCIAIS
-    ========================== -->
-    <nav
-      class="redes reveal"
-      aria-label="Redes sociais"
-    >
-
-      <a
-        href="https://github.com/wander671"
-        target="_blank"
-        rel="noopener"
-        class="rede"
-      >
-        <span class="rede__icon">◆</span>
-        GitHub
-      </a>
-
-      <a
-        href="https://www.linkedin.com/in/wander-farias-396066363/"
-        target="_blank"
-        rel="noopener"
-        class="rede"
-      >
-        <span class="rede__icon">◆</span>
-        LinkedIn
-      </a>
-
-      <a
-        href="https://www.instagram.com/wanderfarias.dev/"
-        target="_blank"
-        rel="noopener"
-        class="rede"
-      >
-        <span class="rede__icon">◆</span>
-        Instagram
-      </a>
-
-      <a
-        href="mailto:wanderfarias72@gmail.com"
-        class="rede"
-      >
-        <span class="rede__icon">◆</span>
-        E-mail
-      </a>
-
-    </nav>
-
-
-    <!-- =========================
-         HABILIDADES
-    ========================== -->
-    <section
-      id="habilidades"
-      aria-label="Habilidades técnicas"
-      class="reveal"
-    >
-
-      <h2 class="section-title">
-        <span class="section-title__num">./</span>
-        habilidades
-      </h2>
-
-      <div class="skills">
-
-        <span class="skill">Python</span>
-        <span class="skill">Flask</span>
-        <span class="skill">SQLite</span>
-        <span class="skill">APIs REST</span>
-        <span class="skill">Requests</span>
-        <span class="skill">HTML5</span>
-        <span class="skill">CSS3</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">Tabulator</span>
-        <span class="skill">Git</span>
-        <span class="skill">GitHub</span>
-        <span class="skill">SQL</span>
-        <span class="skill">Pandas</span>
-        <span class="skill">Automação</span>
-        <span class="skill">Inteligência Artificial</span>
-        <span class="skill">Responsividade</span>
-        <span class="skill">PostgreSQL</span>
-        <span class="skill">Psycopg</span>
-        <span class="skill">IA Generativa</span>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================
-         PROJETOS
-    ========================== -->
-    <section
-      id="projetos"
-      aria-label="Projetos"
-      class="reveal"
-    >
-
-      <h2 class="section-title">
-        <span class="section-title__num">./</span>
-        projetos
-      </h2>
-
-      <div class="filetree">
-
-        
-        
-        <!-- API DE COMÉRCIO ELETRÔNICO -->
-        <a
-          href="https://github.com/wander671/ecommerce-api"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file"
+      <div class="hero__photo">
+        <img
+          src="Foto.jpg"
+          alt="Wander Farias"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
         >
-          <div class="file__icon">🛒</div>
+        <div class="hero__photo-fallback" aria-hidden="true">WF</div>
+      </div>
+    </section>
 
-          <div class="file__info">
-            <div class="file__top">
-              <span class="file__name">
-                API de Comércio Eletrônico
-              </span>
+    <!-- PROJETOS -->
+    <section id="projetos" class="section" aria-label="Projetos">
+      <div class="section__header">
+        <h2 class="section__title">Projetos</h2>
+        <a href="https://github.com/wander671" target="_blank" rel="noopener noreferrer" class="section__link">
+          Ver todos no GitHub ↗
+        </a>
+      </div>
 
-              <span class="project-status">
-                Em desenvolvimento
-              </span>
+      <div class="projects-list">
+
+        <a href="https://github.com/wander671/ecommerce-api" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>API de Comércio Eletrônico</h3>
+              <span class="tag tag--wip">Em desenvolvimento</span>
             </div>
-
-            <span class="file__desc">
-              API REST desenvolvida com Python e FastAPI,
-              utilizando PostgreSQL para persistência de dados
-              e Docker para gerenciamento do ambiente.
-              O projeto contempla cadastro de produtos,
-              autenticação de usuários e carrinho de compras.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              API REST com cadastro de produtos, autenticação de usuários e carrinho de compras.
+              Persistência em PostgreSQL e ambiente containerizado com Docker.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
               <span>FastAPI</span>
               <span>PostgreSQL</span>
               <span>Docker</span>
-              <span>Docker Compose</span>
             </div>
           </div>
-
-          <span class="file__go">↗</span>
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
-        <!-- AGENDA MÉDICA -->
-        <a
-          href="https://github.com/wander671/sistema-agenda-medica"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">🩺</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                sistema-agenda-medica
-              </span>
-
-              <span class="project-status project-status--completed">
-                Concluído
-              </span>
-
+        <a href="https://github.com/wander671/sistema-agenda-medica" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>Sistema de Agenda Médica</h3>
+              <span class="tag">Concluído</span>
             </div>
-
-            <span class="file__desc">
-              Sistema web para gerenciamento de consultas médicas,
-              desenvolvido com Python, Flask, SQLite, SQL, APIs REST e Tabulator.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              Aplicação web para gerenciamento de consultas médicas com Flask, SQLite, APIs REST e interface de tabelas com Tabulator.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
               <span>Flask</span>
               <span>SQLite</span>
-              <span>SQL</span>
               <span>REST API</span>
             </div>
-
           </div>
-
-          <span class="file__go">↗</span>
-
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
-
-        <!-- AGENTES DE IA -->
-        <a
-          href="https://github.com/wander671/Agentes-de-IA-com-Python"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">🤖</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                Agentes-de-IA-com-Python
-              </span>
-
-              <span class="project-status project-status--completed">
-                Projeto
-              </span>
-
+        <a href="https://github.com/wander671/Agentes-de-IA-com-Python" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>Agentes de IA com Python</h3>
+              <span class="tag">Estudo</span>
             </div>
-
-            <span class="file__desc">
-              Projeto desenvolvido em Python explorando conceitos
-              de Inteligência Artificial e construção de agentes.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              Experimentos práticos construindo agentes em Python com modelos de linguagem e automação de tarefas.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
-              <span>IA</span>
-              <span>Agentes</span>
+              <span>IA Generativa</span>
             </div>
-
           </div>
-
-          <span class="file__go">↗</span>
-
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
-
-        <!-- CHATBOT IA -->
-        <a
-          href="https://github.com/wander671/Chatbot-IA-Python"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">💬</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                Chatbot-IA-Python
-              </span>
-
-              <span class="project-status project-status--completed">
-                Projeto
-              </span>
-
+        <a href="https://github.com/wander671/Chatbot-IA-Python" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>Chatbot com IA</h3>
+              <span class="tag">Estudo</span>
             </div>
-
-            <span class="file__desc">
-              Chatbot desenvolvido com Python utilizando conceitos
-              de Inteligência Artificial e interação com o usuário.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              Interface de conversação desenvolvida em Python integrada a conceitos de processamento de linguagem natural.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
-              <span>IA</span>
               <span>Chatbot</span>
             </div>
-
           </div>
-
-          <span class="file__go">↗</span>
-
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
-
-        <!-- ANÁLISE DE DADOS -->
-        <a
-          href="https://github.com/wander671/Analise-de-dados-Python"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">📊</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                Analise-de-dados-Python
-              </span>
-
-              <span class="project-status project-status--completed">
-                Projeto
-              </span>
-
+        <a href="https://github.com/wander671/Analise-de-dados-Python" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>Análise de Dados com Python</h3>
+              <span class="tag">Estudo</span>
             </div>
-
-            <span class="file__desc">
-              Projeto de análise de dados utilizando Python para
-              exploração, tratamento e interpretação de informações.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              Exploração, limpeza e interpretação de conjuntos de dados utilizando Pandas.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
               <span>Pandas</span>
-              <span>Análise de Dados</span>
             </div>
-
           </div>
-
-          <span class="file__go">↗</span>
-
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
-
-        <!-- AUTOMAÇÃO PYTHON -->
-        <a
-          href="https://github.com/wander671/Automacao-Python"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">⚙️</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                Automacao-Python
-              </span>
-
-              <span class="project-status project-status--completed">
-                Projeto
-              </span>
-
+        <a href="https://github.com/wander671/Automacao-Python" target="_blank" rel="noopener noreferrer" class="project-row">
+          <div class="project-row__main">
+            <div class="project-row__head">
+              <h3>Automação de Tarefas</h3>
+              <span class="tag">Estudo</span>
             </div>
-
-            <span class="file__desc">
-              Projeto de automação desenvolvido com Python,
-              aplicando programação para otimizar tarefas repetitivas.
-            </span>
-
-            <div class="project-tech">
+            <p>
+              Scripts em Python com PyAutoGUI para automatizar rotinas repetitivas no computador.
+            </p>
+            <div class="project-row__stack">
               <span>Python</span>
-              <span>Automação</span>
               <span>PyAutoGUI</span>
             </div>
-
           </div>
-
-          <span class="file__go">↗</span>
-
-        </a>
-
-
-        <!-- GITHUB -->
-        <a
-          href="https://github.com/wander671"
-          target="_blank"
-          rel="noopener"
-          class="file"
-        >
-
-          <div class="file__icon">💻</div>
-
-          <div class="file__info">
-
-            <div class="file__top">
-
-              <span class="file__name">
-                github
-              </span>
-
-              <span class="project-status">
-                Repositórios
-              </span>
-
-            </div>
-
-            <span class="file__desc">
-              Confira meus repositórios, projetos e estudos
-              desenvolvidos durante minha jornada na programação.
-            </span>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Projetos</span>
-              <span>GitHub</span>
-            </div>
-
-          </div>
-
-          <span class="file__go">↗</span>
-
+          <span class="project-row__arrow" aria-hidden="true">↗</span>
         </a>
 
       </div>
-
     </section>
 
+    <!-- SOBRE + STACK -->
+    <section id="sobre" class="section split" aria-label="Sobre e Habilidades">
+      <div class="split__left">
+        <h2 class="section__title">Sobre</h2>
+        <div class="prose">
+          <p>
+            Estudo Análise e Desenvolvimento de Sistemas e concentro minha prática em Python e desenvolvimento Back-end — trabalhando com Flask, FastAPI, APIs REST e bancos relacionais como PostgreSQL e SQLite.
+          </p>
+          <p>
+            Também venho estudando IA Generativa aplicada ao código, automação e análise de dados. No momento, estou desenvolvendo o <strong>StudyRoom</strong>, uma plataforma de estudos colaborativos.
+          </p>
+          <p>
+            Estou aberto a oportunidades de estágio ou posições júnior onde eu possa contribuir com código limpo e continuar aprendendo na prática.
+          </p>
+        </div>
+      </div>
 
-    <!-- =========================
-         FORMAÇÃO
-    ========================== -->
-    <section
-      id="formacao"
-      aria-label="Formação acadêmica"
-      class="reveal"
-    >
+      <div class="split__right" id="habilidades">
+        <h2 class="section__title">Tecnologias</h2>
+        <div class="stack-group">
+          <span class="stack-label">Back-end & Dados</span>
+          <p>Python, Flask, FastAPI, APIs REST, Requests, SQL, PostgreSQL, SQLite, Psycopg, Pandas</p>
+        </div>
+        <div class="stack-group">
+          <span class="stack-label">Front-end</span>
+          <p>HTML5, CSS3, JavaScript, Tabulator, Responsividade</p>
+        </div>
+        <div class="stack-group">
+          <span class="stack-label">Ferramentas & Outros</span>
+          <p>Git, GitHub, Docker, Automação, IA Generativa</p>
+        </div>
+      </div>
+    </section>
 
-      <h2 class="section-title">
-        <span class="section-title__num">./</span>
-        formação
-      </h2>
-
-      <div class="formation">
-
-        <div class="formation__item">
-
-          <span class="formation__icon">💻</span>
-
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="section" aria-label="Formação acadêmica">
+      <h2 class="section__title">Formação</h2>
+      <div class="edu-list">
+        <div class="edu-item">
           <div>
-
-            <h3>
-              Análise e Desenvolvimento de Sistemas
-            </h3>
-
-            <p>
-              Centro Universitário Estácio
-            </p>
-
-            <span class="formation__status">
-              4º semestre • Cursando
-            </span>
-
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p>Centro Universitário Estácio</p>
           </div>
-
+          <span class="edu-item__meta">4º semestre · Cursando</span>
         </div>
-
-
-        <div class="formation__item">
-
-          <span class="formation__icon">🎓</span>
-
+        <div class="edu-item">
           <div>
-
-            <h3>
-              Programação Front-end
-            </h3>
-
-            <p>
-              Formação em HTML, CSS, JavaScript e fundamentos
-              de desenvolvimento web.
-            </p>
-
+            <h3>Programação Front-end</h3>
+            <p>Formação em HTML, CSS, JavaScript e fundamentos web.</p>
           </div>
-
+          <span class="edu-item__meta">Concluído</span>
         </div>
-
       </div>
-
     </section>
 
+    <!-- CERTIFICADOS -->
+    <section id="certificados" class="section" aria-label="Certificados e Diplomas">
+      <h2 class="section__title">Certificados</h2>
 
-    <!-- =========================
-         CERTIFICADOS
-    ========================== -->
-    <section
-      id="certificados"
-      aria-label="Certificados e Diplomas"
-      class="reveal"
-    >
+      <div class="cert-list">
+        <button type="button" class="cert-item" onclick="abrirModal('Certificado Grau.jpg')">
+          <span class="cert-item__title">Programador</span>
+          <span class="cert-item__org">Grau Profissionalizante</span>
+        </button>
 
-      <h2 class="section-title">
-        <span class="section-title__num">./</span>
-        certificados
-      </h2>
+        <button type="button" class="cert-item" onclick="abrirModal('Certificado IA.png')">
+          <span class="cert-item__title">AI Code Experience</span>
+          <span class="cert-item__org">Academia das IAs</span>
+        </button>
 
-      <div class="cert-grid">
+        <button type="button" class="cert-item" onclick="abrirModal('Certificado Santander.png')">
+          <span class="cert-item__title">Python</span>
+          <span class="cert-item__org">Santander Open Academy</span>
+        </button>
 
-        <!-- Grau -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Certificado Grau.jpg')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado de Programador"
-          onkeydown="if(event.key==='Enter') abrirModal('Certificado Grau.jpg')"
-        >
-          <div class="cert-card__icon">💻</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Programador</h3>
-            <p class="cert-card__org">Grau Profissionalizante</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Generative AI for Coding.png')">
+          <span class="cert-item__title">Generative AI for Coding</span>
+          <span class="cert-item__org">FIAP</span>
+        </button>
 
-        <!-- Academia das IAs -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Certificado IA.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado AI Code Experience"
-          onkeydown="if(event.key==='Enter') abrirModal('Certificado IA.png')"
-        >
-          <div class="cert-card__icon">🤖</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">AI Code Experience</h3>
-            <p class="cert-card__org">Academia das IAs</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Camada de trasnporte e seus protocolos.png')">
+          <span class="cert-item__title">Camada de Transporte e seus Protocolos</span>
+          <span class="cert-item__org">Intelbras</span>
+        </button>
 
-        <!-- Santander -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Certificado Santander.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Python"
-          onkeydown="if(event.key==='Enter') abrirModal('Certificado Santander.png')"
-        >
-          <div class="cert-card__icon">🐍</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Python</h3>
-            <p class="cert-card__org">Santander Open Academy</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Camadas de rede e seus protocolos.png')">
+          <span class="cert-item__title">Camada de Rede e seus Protocolos</span>
+          <span class="cert-item__org">Intelbras</span>
+        </button>
 
-        <!-- FIAP - Anterior -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Generative AI for Coding.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Generative AI for Coding"
-          onkeydown="if(event.key==='Enter') abrirModal('Generative AI for Coding.png')"
-        >
-          <div class="cert-card__icon">🤖</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Generative AI for Coding</h3>
-            <p class="cert-card__org">FIAP</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Cloud Fundamentals, Administration and Solution Architect.png')">
+          <span class="cert-item__title">Administration and Solution Architect</span>
+          <span class="cert-item__org">FIAP</span>
+        </button>
 
-        <!-- INTELBRAS - Camada de transporte -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Camada de trasnporte e seus protocolos.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Camada de transporte e seus protocolos"
-          onkeydown="if(event.key==='Enter') abrirModal('intelbras-transporte.png')"
-        >
-          <div class="cert-card__icon">🌐</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Camada de Transporte e seus Protocolos</h3>
-            <p class="cert-card__org">Intelbras</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Engenharia de Software.png')">
+          <span class="cert-item__title">Engenharia de Software</span>
+          <span class="cert-item__org">FIAP</span>
+        </button>
 
-        <!-- INTELBRAS - Camada de rede -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Camadas de rede e seus protocolos.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Camada de rede e seus protocolos"
-          onkeydown="if(event.key==='Enter') abrirModal('intelbras-rede.png')"
-        >
-          <div class="cert-card__icon">🔌</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Camada de Rede e seus Protocolos</h3>
-            <p class="cert-card__org">Intelbras</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Prompt Engineering.png')">
+          <span class="cert-item__title">Prompt Engineering</span>
+          <span class="cert-item__org">FIAP</span>
+        </button>
 
-        <!-- FIAP - Administration and Solution Architect -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Cloud Fundamentals, Administration and Solution Architect.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Administration and Solution Architect"
-          onkeydown="if(event.key==='Enter') abrirModal('fiap-admin-solution-architect.png')"
-        >
-          <div class="cert-card__icon">🏛️</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Administration and Solution Architect</h3>
-            <p class="cert-card__org">FIAP</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
+        <button type="button" class="cert-item" onclick="abrirModal('Python Development.png')">
+          <span class="cert-item__title">Python Development</span>
+          <span class="cert-item__org">FIAP</span>
+        </button>
 
-        <!-- FIAP - Engenharia de Software -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Engenharia de Software.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Engenharia de Software"
-          onkeydown="if(event.key==='Enter') abrirModal('fiap-engenharia-software.png')"
-        >
-          <div class="cert-card__icon">⚙️</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Engenharia de Software</h3>
-            <p class="cert-card__org">FIAP</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
-
-        <!-- FIAP - Prompt Engineering -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Prompt Engineering.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Prompt Engineering"
-          onkeydown="if(event.key==='Enter') abrirModal('fiap-prompt-engineering.png')"
-        >
-          <div class="cert-card__icon">💡</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Prompt Engineering</h3>
-            <p class="cert-card__org">FIAP</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
-
-        <!-- FIAP - Python Development -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Python Development.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado Python Development"
-          onkeydown="if(event.key==='Enter') abrirModal('fiap-python-development.png')"
-        >
-          <div class="cert-card__icon">🐍</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">Python Development</h3>
-            <p class="cert-card__org">FIAP</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
-
-        <!-- GOOGLE - AI Fundamentals -->
-        <div
-          class="cert-card"
-          onclick="abrirModal('Certificado Google.png')"
-          role="button"
-          tabindex="0"
-          aria-label="Abrir certificado AI Fundamentals"
-          onkeydown="if(event.key==='Enter') abrirModal('google-ai-fundamentals.png')"
-        >
-          <div class="cert-card__icon">🤖</div>
-          <div class="cert-card__info">
-            <h3 class="cert-card__title">AI Fundamentals</h3>
-            <p class="cert-card__org">Google</p>
-          </div>
-          <span class="cert-card__go">↗</span>
-        </div>
-
+        <button type="button" class="cert-item" onclick="abrirModal('Certificado Google.png')">
+          <span class="cert-item__title">AI Fundamentals</span>
+          <span class="cert-item__org">Google</span>
+        </button>
       </div>
-
     </section>
 
-
-      <!-- =========================
-         SOBRE MIM
-      ========================== -->
-
-      <section
-        class="about reveal"
-        aria-label="Sobre minha jornada"
-      >
-
-        <h2 class="section-title">
-          <span class="section-title__num">./</span>
-          sobre mim
-        </h2>
-
-        <div class="about__content">
-
-
-      <p>
-        Sou estudante de Análise e Desenvolvimento de Sistemas e venho
-        construindo minha trajetória na tecnologia através de estudos,
-        projetos práticos e aprendizado contínuo.
-      </p>
-
-      <p>
-        Meu foco principal está em Python e desenvolvimento Back-end,
-        trabalhando com Flask, APIs REST, SQL e bancos de dados como
-        PostgreSQL e SQLite, buscando sempre desenvolver aplicações
-        organizadas e funcionais.
-      </p>
-
-      <p>
-        Também venho ampliando meus conhecimentos em Inteligência Artificial,
-        IA Generativa, automação e análise de dados com Python. Recentemente,
-        concluí o curso Generative AI for Coding pela FIAP, aprofundando
-        meus conhecimentos sobre o uso de IA aplicada ao desenvolvimento.
-      </p>
-
-      <p>
-        Gosto de transformar o que aprendo em projetos reais. Atualmente,
-        desenvolvo o StudyRoom, uma plataforma de estudos colaborativos,
-        enquanto continuo evoluindo tecnicamente e construindo novos projetos
-        para meu portfólio.
-      </p>
-
-      <p>
-        Meu objetivo é crescer profissionalmente na área de tecnologia,
-        continuar aprendendo e transformar conhecimento em soluções que
-        possam gerar valor na prática.
-      </p>
-
-
+    <!-- CONTATO / FOOTER -->
+    <footer class="footer" id="contato">
+      <div class="footer__main">
+        <h2>Vamos conversar</h2>
+        <p>Disponível para oportunidades de estágio, vagas júnior ou projetos.</p>
+        <div class="footer__actions">
+          <a href="mailto:wanderfarias72@gmail.com" class="btn btn--primary">wanderfarias72@gmail.com</a>
+          <a href="https://wa.me/5521999990000" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">WhatsApp ↗</a>
         </div>
-
-      </section>
-
-
-
-    <!-- =========================
-         CTA
-    ========================== -->
-    <section
-      class="cta reveal"
-      id="contato"
-      aria-label="Contato"
-    >
-
-      <div class="cta__glow"></div>
-
-      <p class="cta__eyebrow">
-        // vamos conversar
-      </p>
-
-      <h2 class="cta__title">
-        Construindo minha próxima oportunidade.
-      </h2>
-
-      <p class="cta__text">
-        Estou sempre buscando aprender, desenvolver novos projetos
-        e evoluir profissionalmente na área de tecnologia.
-      </p>
-
-      <div class="cta__actions">
-
-        <a
-          href="mailto:wanderfarias72@gmail.com"
-          class="cta__button"
-        >
-          Entre em contato →
-        </a>
-
-        <a
-          href="https://wa.me/5521999990000"
-          target="_blank"
-          rel="noopener"
-          class="cta__button cta__button--outline"
-        >
-          WhatsApp ↗
-        </a>
-
       </div>
 
-    </section>
-
-
-    <!-- =========================
-         RODAPÉ
-    ========================== -->
-    <footer class="footer">
-
-      <p class="footer__label">
-        contato
-      </p>
-
-      <a
-        href="mailto:wanderfarias72@gmail.com"
-        class="footer__mail"
-      >
-        wanderfarias72@gmail.com
-      </a>
-
-      <p class="footer__copy">
-        © 2026 Wander Farias. Todos os direitos reservados.
-      </p>
-
+      <div class="footer__bottom">
+        <span>© 2026 Wander Farias</span>
+        <div class="footer__links">
+          <a href="https://github.com/wander671" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/wander-farias-396066363/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com/wanderfarias.dev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
     </footer>
 
   </main>
 
-
-  <!-- =========================
-        MODAL
-  ========================== -->
-  <div
-    id="modal-certificado"
-    class="modal"
-    onclick="fecharModal(event)"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Visualização do certificado"
-  >
-
-    <button
-      class="modal__close"
-      onclick="fecharModal(event)"
-      aria-label="Fechar certificado"
-    >
-      &times;
-    </button>
-
-    <img
-      id="modal-img"
-      class="modal__content"
-      src=""
-      alt="Certificado"
-    >
-
+  <!-- MODAL -->
+  <div id="modal-certificado" class="modal" onclick="fecharModal(event)" role="dialog" aria-modal="true" aria-label="Visualização do certificado">
+    <button class="modal__close" onclick="fecharModal(event)" aria-label="Fechar certificado">&times;</button>
+    <img id="modal-img" class="modal__content" src="" alt="Certificado">
   </div>
 
-
-  <!-- =========================
-        JAVASCRIPT EXTERNO
-  ========================== -->
   <script src="script.js" defer></script>
-
 </body>
 </html>
